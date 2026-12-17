@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+  <title>Gesture Presentation — Swipe to change slides</title>
+  <style>
+    @keyframes swipe { 0%,20%,100% { transform: translateX(0) } 50%,70% { transform: translateX(66px) } }
+    @media (prefers-reduced-motion: no-preference) { .hand { animation: swipe 3s ease-in-out infinite } }
+  </style>
+  <rect x=".5" y=".5" width="999" height="149" rx="16" fill="#09090e" stroke="#30303b"/>
+  <g font-family="monospace">
+    <text x="38" y="65" font-size="36" font-weight="bold" fill="#eeece8">Gesture Presentation<tspan fill="#aaaaff"> ↗</tspan></text>
+    <text x="38" y="107" font-size="23" fill="#aaaaff">Swipe to change slides</text>
+  </g>
+  <g color="#aaaaff" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+    <rect x="794" y="28" width="154" height="94" rx="8"/>
+    <path d="M813 50H886M813 63H856M813 102L848 83L874 92L923 54"/>
+    <path class="swipe" d="M613 75H751M738 62L751 75L738 88" stroke-dasharray="5 6"/>
+    <g class="hand" stroke-linejoin="round">
+      <path fill="#19182d" d="M641 110L618 83Q614 73 624 75L638 85V43Q644 32 650 43V67Q655 56 663 65Q670 60 676 70Q689 65 689 80L685 105L679 115H647Z"/>
+      <circle cx="644" cy="45" r="3" fill="currentColor"/>
+    </g>
+  </g>
+</svg>

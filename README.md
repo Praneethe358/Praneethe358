@@ -2,11 +2,32 @@
   <img src="./profile/terminal.svg" width="100%" alt="Praneeth E — AI Data Scientist and ML Engineer in Coimbatore, India. Founder of TruBill. Open my portfolio." />
 </a>
 
-**[TruBill](https://praneeth.tech/#projects)** · I built TruBill so retailers can create GST invoices at checkout and send them straight to customers on WhatsApp.
+<a href="https://github.com/Praneethe358/Z-Axis"><img src="./profile/z-axis.svg" width="100%" alt="Z-Axis — Turn a photo into a 3D mesh. Open repository." /></a>
 
-**[LexiCore](https://praneeth.tech/#projects)** · I combined keyword search with vector retrieval so people can find documents by exact terms or by meaning.
+<details>
+<summary>How Z-Axis works</summary>
 
-**[AgentOps](https://praneeth.tech/#projects)** · I use LangGraph to coordinate AI agents and track how they hand tasks to one another.
+I remove the background with U²-Net, send the cutout to TripoSR, then render the GLB mesh in Three.js. The viewer lets you rotate the model and inspect its wireframe.
+
+</details>
+
+<a href="https://github.com/Praneethe358/Gesture-Presentation"><img src="./profile/gesture-presentation.svg" width="100%" alt="Gesture Presentation — Swipe to change slides. Open repository." /></a>
+
+<details>
+<summary>How Gesture Presentation works</summary>
+
+OpenCV reads the camera feed. MediaPipe tracks hand landmarks, and PyAutoGUI sends a right or left arrow key when it detects a swipe.
+
+</details>
+
+<a href="https://github.com/Praneethe358/EchoNode"><img src="./profile/echonode.svg" width="100%" alt="EchoNode — Reuse answers to similar prompts. Open repository." /></a>
+
+<details>
+<summary>How EchoNode works</summary>
+
+My FastAPI gateway checks Redis for a semantically similar prompt. A match returns the cached answer. On a miss, the gateway forwards the request to a model provider and streams the response.
+
+</details>
 
 ### `$ cat stack.txt`
 
