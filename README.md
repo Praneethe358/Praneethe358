@@ -27,4 +27,8 @@ Delivery   Docker · GitHub Actions · Vercel · WhatsApp Cloud API
 
 ---
 
-`$ connect` &nbsp; [praneeth.tech](https://praneeth.tech) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/praneeth-e-4240a3349) &nbsp; / &nbsp; [Email](mailto:praneethpraneeth8888@gmail.com)
+### `$ connect`
+
+<a href="https://praneeth.tech"><img src="./profile/portfolio.svg" height="32" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/praneeth-e-4240a3349"><img src="./profile/linkedin.svg" height="32" alt="LinkedIn" /></a>
+<a href="mailto:praneethpraneeth8888@gmail.com"><img src="./profile/email.svg" height="32" alt="Email" /></a>

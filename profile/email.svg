@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="44" viewBox="0 0 121 44">
+  <title>Email</title>
+  <rect x=".5" y=".5" width="120" height="43" rx="10" fill="#101015" stroke="#363642"/>
+  <g transform="translate(24 22)" fill="none" stroke="#62e3ad" stroke-width="2" stroke-linecap="round"><rect x="-12" y="-9" width="24" height="18" rx="3"/><path d="M-11 -7L0 1L11 -7"/></g>
+  <text x="47" y="28" font-family="monospace" font-size="18" fill="#eeece8">Email</text>
+</svg>
