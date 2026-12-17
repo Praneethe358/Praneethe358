@@ -1,31 +1,32 @@
 <a href="https://praneeth.tech">
-  <img src="./profile/terminal.svg" width="100%" alt="Praneeth E — AI Data Scientist and ML Engineer in Coimbatore, India. Founder of TruBill. Open my portfolio." />
-</a>
+  <img src="./profile/terminal.svg" width="100%" alt="Praneeth E — AI Data Scientist and ML Engineer in Coimbatore, India. Open my portfolio." /></a>
 
-<a href="https://github.com/Praneethe358/Z-Axis"><img src="./profile/z-axis.svg" width="100%" alt="Z-Axis — Turn a photo into a 3D mesh. Open repository." /></a>
+## Projects
+
+<a href="https://github.com/Praneethe358/skillDNA"><img src="./profile/skilldna.svg" width="100%" alt="SkillDNA — Learn a workflow from an expert. Open repository." /></a>
 
 <details>
-<summary>How Z-Axis works</summary>
+<summary>How SkillDNA works</summary>
 
-I remove the background with U²-Net, send the cutout to TripoSR, then render the GLB mesh in Three.js. The viewer lets you rotate the model and inspect its wireframe.
+My research prototype learns the order of steps from expert demonstrations. It asks the expert to resolve ambiguous steps, then guides a beginner and flags skipped prerequisites. I tested it with synthetic data.
 
 </details>
 
-<a href="https://github.com/Praneethe358/Gesture-Presentation"><img src="./profile/gesture-presentation.svg" width="100%" alt="Gesture Presentation — Swipe to change slides. Open repository." /></a>
+<a href="https://github.com/Praneethe358/Marg-AI"><img src="./profile/marg-ai.svg" width="100%" alt="MARG AI — Map road hazards from dashcam video. Open repository." /></a>
 
 <details>
-<summary>How Gesture Presentation works</summary>
+<summary>How MARG AI works</summary>
 
-OpenCV reads the camera feed. MediaPipe tracks hand landmarks, and PyAutoGUI sends a right or left arrow key when it detects a swipe.
+YOLO detects hazards such as potholes in dashcam footage. A FastAPI service stores the locations in PostGIS so an augmented reality client can place warnings on the road.
 
 </details>
 
-<a href="https://github.com/Praneethe358/EchoNode"><img src="./profile/echonode.svg" width="100%" alt="EchoNode — Reuse answers to similar prompts. Open repository." /></a>
+<a href="https://github.com/Praneethe358/LexiCore"><img src="./profile/lexicore.svg" width="100%" alt="LexiCore — Search PDFs and cite the source page. Open repository." /></a>
 
 <details>
-<summary>How EchoNode works</summary>
+<summary>How LexiCore works</summary>
 
-My FastAPI gateway checks Redis for a semantically similar prompt. A match returns the cached answer. On a miss, the gateway forwards the request to a model provider and streams the response.
+I combine BM25 keyword matches with vector search in Qdrant, then rerank the passages. LexiCore streams its answer with page citations so readers can check the source.
 
 </details>
 
