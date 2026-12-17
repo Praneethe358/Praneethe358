@@ -10,12 +10,14 @@
 
 ### `$ cat stack.txt`
 
-```console
-AI         Python · PyTorch · OpenCV · LangGraph
-Web        Next.js · React · Tailwind CSS
-Backend    FastAPI · Supabase · PostgreSQL · Redis
-Delivery   Docker · GitHub Actions · Vercel · WhatsApp Cloud API
-```
+| Focus | Core technologies |
+| :--- | :--- |
+| **Machine learning** | `Python` `PyTorch` `XGBoost` `SHAP` |
+| **Computer vision** | `OpenCV` `MediaPipe` `TripoSR` |
+| **Retrieval & agents** | `LangGraph` `Qdrant` `BM25` `RAGAS` |
+| **Web & 3D** | `React` `Next.js` `Three.js` `Tailwind CSS` |
+| **APIs & data** | `FastAPI` `PostgreSQL` `Supabase` `Redis` |
+| **MLOps** | `Docker` `GitHub Actions` `Prometheus` |
 
 <details>
 <summary><code>$ git shortlog</code> · GitHub activity</summary>
