@@ -1,5 +1,5 @@
 <a href="https://praneeth.tech">
-  <img src="./profile/terminal.svg" width="100%" alt="Praneeth E — AI Data Scientist and ML Engineer in Coimbatore, India. Open my portfolio." /></a>
+  <img src="./profile/terminal.svg" width="100%" alt="Praneeth E — AI Data Scientist and ML Engineer in Coimbatore, India. Founder of TruBill. Open my portfolio." /></a>
 
 ## Projects
 
