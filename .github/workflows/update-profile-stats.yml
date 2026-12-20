@@ -24,7 +24,7 @@ jobs:
           fetch-depth: 0
 
       - name: Generate streak stats SVG
-        uses: DenverCoder1/github-readme-streak-stats@d855de1a23fe45bdda5ffbc28a6d4b80b0f107e1 # v1.8.0
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
         with:
           options: user=Praneethe358&theme=dark&hide_border=true&background=08090C&ring=4F5FE3&fire=C2D929&currStreakLabel=4F5FE3&sideLabels=9AA1B2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA1B2
           path: profile/streak.svg
